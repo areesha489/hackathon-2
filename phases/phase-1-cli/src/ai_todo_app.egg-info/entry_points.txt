@@ -1,0 +1,2 @@
+[console_scripts]
+ai-todo = src.cli.todo_cli:main
